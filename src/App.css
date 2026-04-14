@@ -1,0 +1,139 @@
+.gird-box{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.card-box {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.card-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.machine-scroll {
+  max-height: 500px;   
+  overflow-y: auto;
+}
+.card-header h6{
+  color: gray;
+}
+.icon{
+  cursor: pointer;
+}
+
+.card-value{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.last-shift{
+  margin: 0;
+  font-size: 14px;
+  background-color: #f1f3f5;
+  padding: 8px 8px;
+  color: black;
+  border-radius: 10px;
+}
+
+.card-footer {
+    background: #f1f3f5;
+    display: flex;
+    margin-top: 10px;
+    padding: 5px 5px;
+    font-size: 12px;
+    justify-content: space-between;
+}
+.label-item{
+    flex: 1;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.label-item:not(:last-child) {
+  border-right: 2px dotted #ccc;
+  height: 60%;
+  align-self: center;
+}
+
+.progress-bar {
+  width: 70%;
+  height: 6px;
+  background: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 50%;
+  background: red;
+}
+
+.card-machine {
+  max-height: 150px;       
+  overflow-y: auto;   
+  background-color: #f1f3f5;    
+  display: flex;
+  flex-direction: column;  
+  gap: 8px;               
+  padding: 8px;
+  border: 1px solid #f1f3f5; 
+  border-radius: 6px;
+}
+
+.machine-item {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 4px 0;                
+  border-bottom: 1px solid black;  
+}
+.card-machines{
+  max-height: 210px;       
+  overflow-y: auto;       
+  display: flex;
+  flex-direction: column;  
+  gap: 8px;               
+  padding: 8px;
+  border: 1px solid #f1f3f5; 
+  border-radius: 6px;
+}
+.card-box {
+  width: 100%;
+  height: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.upcoming-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-machines {
+  flex: 1;
+  overflow-y: auto;
+}  
+.converted-column{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.chart-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+/* Chart Scroll */
+.chart-wrap {
+  grid-column: 1/ -1;
+  
+}
+
